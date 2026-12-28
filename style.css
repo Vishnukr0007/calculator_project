@@ -1,0 +1,151 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000B2A;
+    background: linear-gradient(#02123A);
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.calculator{
+     width: 350px;
+     padding: 25px;
+     height: 550px;
+     border-radius: 25px;
+     background: rgba(5, 17, 43, 0.85);
+
+    border: 1px solid #0D91B9;
+
+    box-shadow:
+        0 0 20px rgba(44, 213, 232, 0.2),
+        0 0 50px rgba(50, 9, 121, 0.4);
+    
+    backdrop-filter: blur(20px);
+}
+
+.calculator-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.calculator-header span {
+    color: #a78bfa;
+}
+
+.display {
+    min-height: 110px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    margin-bottom: 25px;
+    overflow: hidden;
+    background-color: #061736;
+    border-radius: 25px;
+     border: 1px solid #0D91B9;
+    padding: 20px;
+}
+
+
+.previous-value {
+    color: #2CD5E8;
+    font-size: 18px;
+    min-height: 25px;
+}
+
+.current-value {
+    color: #2CD5E8;
+    font-size: 42px;
+    font-weight: bold;
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: 50px;
+    border: none;
+    border-radius: 16px;
+    background: #112343;
+    color: #B5DDF2;
+    border: 1px solid #29446C;
+    color: #B5DDF2;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #061736;
+    transform: translateY(-3px);
+}
+
+button:active {
+    transform: scale(0.94);
+}
+
+.special {
+    background: #061736;
+    color: #c4b5fd;
+}
+.special:hover{
+    background-color: #29446C;
+}
+
+.operator {
+       background: linear-gradient(
+        135deg,
+        #0D4572,
+        #0D91B9
+    );
+   color: #2CD5E8;
+    border: 1px solid #2CD5E8;
+}
+ 
+.operator:hover {
+    background: #3db3d7;
+}
+
+.zero{
+    grid-column: span 2;
+}
+
+.equal {
+   background: linear-gradient(  135deg, #0D91B9,#2CD5E8); 
+        
+    box-shadow: 0 0 20px rgba(44, 213, 232, 0.6);
+    
+}
+
+.equal:hover {
+    background: #2CD5E8;
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        width: 100%;
+        padding: 18px;
+    }
+
+    button {
+        height: 58px;
+    }
+}
